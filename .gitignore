@@ -16,13 +16,10 @@ coverage/
 *.log
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # IDE and editor-specific files
 .idea/
-.vscode/
 *.sublime-project
 *.sublime-workspace
 
@@ -38,3 +35,4 @@ Icon?
 *.tgz
 *.gz
 *.zip
+config.bat
